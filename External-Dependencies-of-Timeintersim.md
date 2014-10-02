@@ -17,3 +17,7 @@
 `C:\Documents  and Settings\All Users\Application Data\Carl Zeiss Meditec\Cirrus background processing service\Logs\Log.txt`
 
 -	mockup (approximation) of actual `Log.txt` file
+
+The diagram below illustrates the described above dependencies
+
+![External files and folders of Timeintersim 09-16-2014](https://github.com/YBerBear/Hub/blob/master/Timeintersim%20external%20dependencies%20diagram.png)
