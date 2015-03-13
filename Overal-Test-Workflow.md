@@ -39,6 +39,6 @@ Step 8: On the Apache-hosting machine, `monitor3` launched (`monitor3.exe` can r
 `Timeintersim` and its dependencies are described in _Timeinersim external files and dependencies_
 
 ## Test execution and termination
-Once a file or folder is create in `C:\Stopit` on the Apache-hosting machine, the “tandem” `testsample --> logtest6` keeps running until it detects presence of that new file or folder. Delay between the instance of creation of that file/folder and its detection depends on the number of log files in the folder `C:\Eugene\TestsOfGnuPlotAndOctave\logs` (hence the need for either (a) more frequent check of the sub-folder `C:\Stopit` OR (b) a limit on number of files processed (“attended”) by `logtest6.m`. A possible implementation of the option (b) may include periodic “purge” of the older local copies).
+Once a file or folder is created in `C:\Stopit` on the Apache-hosting machine, the “tandem” `testsample --> logtest6` keeps running until it detects presence of that new file or folder. Delay between the instance of creation of that file/folder and its detection depends on the number of log files in the folder `C:\Eugene\TestsOfGnuPlotAndOctave\logs` (hence the need for either (a) more frequent check of the sub-folder `C:\Stopit` OR (b) a limit on number of files processed (“attended”) by `logtest6.m`. A possible implementation of the option (b) may include periodic “purge” of the older local copies).
 
 
